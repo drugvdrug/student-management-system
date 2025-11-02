@@ -1,0 +1,19 @@
+# Зависимости
+backend/node_modules/
+
+# Файлы с данными (не выгружаем чтобы данные были локальными)
+backend/students.json
+
+# Логи
+*.log
+npm-debug.log*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
